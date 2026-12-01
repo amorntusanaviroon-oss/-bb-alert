@@ -13,7 +13,7 @@
    "title": "Non-Farm Employment Change",
    "cur": "USD",
    "impact": "high",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
@@ -25,6 +25,6 @@
    "previous": "4.1%"
   }
  ],
- "fetched_at": 1796145164,
+ "fetched_at": 1796166869,
  "reminded": []
 }
