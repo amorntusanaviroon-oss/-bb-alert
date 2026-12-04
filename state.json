@@ -1,7 +1,7 @@
 {
-  "raw_up": 8,
+  "raw_up": 0,
   "raw_lo": 0,
-  "up": 8,
+  "up": 0,
   "lo": 0,
   "last_up": {
     "M30": 1796391629,
@@ -14,27 +14,18 @@
     "H4": 1795618351,
     "D1": 1795620270
   },
-  "esc_up": {
-    "M30": 1
-  },
+  "esc_up": {},
   "esc_lo": {},
   "init": true,
-  "since_up": 1796391629,
-  "sent_up": 1796391629,
-  "px_up": 3706.5,
+  "since_up": 0,
+  "sent_up": 0,
+  "px_up": 0,
   "since_lo": 0,
   "sent_lo": 0,
   "px_lo": 0,
-  "cont_up": {
-    "M30": {
-      "ts": "2026-12-04 15:00:00+00:00",
-      "n": 4
-    }
-  },
+  "cont_up": {},
   "cont_lo": {},
-  "hist_up": [
-    1796391629
-  ],
+  "hist_up": [],
   "hist_lo": [],
   "tg_offset": 185533853,
   "cmds_set": true
