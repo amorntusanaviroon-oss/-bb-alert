@@ -1,5 +1,70 @@
 {
- "events": [],
- "fetched_at": 1796535152,
+ "events": [
+  {
+   "time": "2026-12-10T02:00:00+07:00",
+   "title": "Federal Funds Rate",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "time": "2026-12-10T02:00:00+07:00",
+   "title": "FOMC Economic Projections",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-10T02:00:00+07:00",
+   "title": "FOMC Statement",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-10T02:30:00+07:00",
+   "title": "FOMC Press Conference",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "time": "2026-12-10T20:30:00+07:00",
+   "title": "Core CPI m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "2026-12-10T20:30:00+07:00",
+   "title": "Core CPI y/y",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "time": "2026-12-10T20:30:00+07:00",
+   "title": "CPI m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "-0.1%",
+   "previous": "0.4%"
+  },
+  {
+   "time": "2026-12-10T20:30:00+07:00",
+   "title": "CPI y/y",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "3.7%",
+   "previous": "3.7%"
+  }
+ ],
+ "fetched_at": 1796556868,
  "reminded": []
 }
