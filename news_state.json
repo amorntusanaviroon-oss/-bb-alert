@@ -1,43 +1,5 @@
 {
- "events": [
-  {
-   "time": "2026-12-10T20:30:00+07:00",
-   "title": "Core CPI m/m",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "time": "2026-12-10T20:30:00+07:00",
-   "title": "Core CPI y/y",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "2.9%",
-   "previous": "2.6%"
-  },
-  {
-   "time": "2026-12-10T20:30:00+07:00",
-   "title": "CPI m/m",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "-0.1%",
-   "previous": "0.4%"
-  },
-  {
-   "time": "2026-12-10T20:30:00+07:00",
-   "title": "CPI y/y",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "3.7%",
-   "previous": "3.7%"
-  }
- ],
- "fetched_at": 1796903670,
- "reminded": [
-  "2026-12-10T20:30:00+07:00|USD|CPI m/m@30",
-  "2026-12-10T20:30:00+07:00|USD|CPI y/y@30",
-  "2026-12-10T20:30:00+07:00|USD|Core CPI m/m@30",
-  "2026-12-10T20:30:00+07:00|USD|Core CPI y/y@30"
- ]
+ "events": [],
+ "fetched_at": 1796925273,
+ "reminded": []
 }
