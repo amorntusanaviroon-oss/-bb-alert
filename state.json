@@ -17,14 +17,14 @@
   "esc_up": {},
   "esc_lo": {
     "H1": 0,
-    "H4": 0
+    "H4": 1
   },
   "init": true,
   "since_up": 0,
   "sent_up": 0,
   "px_up": 0,
   "since_lo": 1796923475,
-  "sent_lo": 1796949040,
+  "sent_lo": 1796950469,
   "px_lo": 3752.60009765625,
   "cont_up": {},
   "cont_lo": {
