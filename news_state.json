@@ -1,5 +1,38 @@
 {
- "events": [],
- "fetched_at": 1797120393,
+ "events": [
+  {
+   "time": "2026-12-15T20:30:00+07:00",
+   "title": "Core PPI m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "2026-12-15T20:30:00+07:00",
+   "title": "PPI m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "-0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "2026-12-16T20:30:00+07:00",
+   "title": "Core Retail Sales m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "time": "2026-12-16T20:30:00+07:00",
+   "title": "Retail Sales m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  }
+ ],
+ "fetched_at": 1797142108,
  "reminded": []
 }
