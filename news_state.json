@@ -13,7 +13,7 @@
    "title": "PPI m/m",
    "cur": "USD",
    "impact": "high",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%"
   },
   {
@@ -33,6 +33,6 @@
    "previous": "0.2%"
   }
  ],
- "fetched_at": 1797272066,
+ "fetched_at": 1797293792,
  "reminded": []
 }
