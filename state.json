@@ -18,14 +18,14 @@
   "esc_lo": {
     "M30": 0,
     "H1": 0,
-    "H4": 0
+    "H4": 1
   },
   "init": true,
   "since_up": 0,
   "sent_up": 0,
   "px_up": 0,
   "since_lo": 1797426985,
-  "sent_lo": 1797440074,
+  "sent_lo": 1797440320,
   "px_lo": 3669.5,
   "cont_up": {},
   "cont_lo": {
