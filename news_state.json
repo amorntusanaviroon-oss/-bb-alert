@@ -1,25 +1,5 @@
 {
- "events": [
-  {
-   "time": "2026-12-16T20:30:00+07:00",
-   "title": "Core Retail Sales m/m",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
-  },
-  {
-   "time": "2026-12-16T20:30:00+07:00",
-   "title": "Retail Sales m/m",
-   "cur": "USD",
-   "impact": "high",
-   "forecast": "0.0%",
-   "previous": "0.2%"
-  }
- ],
- "fetched_at": 1797423868,
- "reminded": [
-  "2026-12-16T20:30:00+07:00|USD|Core Retail Sales m/m@30",
-  "2026-12-16T20:30:00+07:00|USD|Retail Sales m/m@30"
- ]
+ "events": [],
+ "fetched_at": 1797445589,
+ "reminded": []
 }
