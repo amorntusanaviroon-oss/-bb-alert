@@ -1,5 +1,22 @@
 {
- "events": [],
- "fetched_at": 1797727346,
+ "events": [
+  {
+   "time": "2026-12-23T20:30:00+07:00",
+   "title": "Core PCE Price Index m/m",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "time": "2026-12-23T20:30:00+07:00",
+   "title": "Final GDP q/q",
+   "cur": "USD",
+   "impact": "high",
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  }
+ ],
+ "fetched_at": 1797748966,
  "reminded": []
 }
