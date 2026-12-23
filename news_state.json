@@ -18,5 +18,8 @@
   }
  ],
  "fetched_at": 1798030593,
- "reminded": []
+ "reminded": [
+  "2026-12-23T20:30:00+07:00|USD|Core PCE Price Index m/m@30",
+  "2026-12-23T20:30:00+07:00|USD|Final GDP q/q@30"
+ ]
 }
